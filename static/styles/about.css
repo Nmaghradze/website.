@@ -1,0 +1,77 @@
+a {
+  font-family: "Freckle Face", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: larger;
+}
+
+ .container-fluid
+{background-color:#FFD230 ;}
+
+
+.nav-btn {
+    padding: 6px 12px;
+    margin: 0 4px;
+    text-decoration: none;
+    color: inherit;
+    background-color: inherit;
+    border: 1px solid currentColor;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-btn:hover {
+    background-color: red;
+    color: white;
+}
+
+
+
+ 
+h2 {
+  font-family:"BPG Irubaqidze", monospace, sans-serif;
+  color: blue;
+  font-weight: bolder;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+   background: linear-gradient(135deg, #ffe27a , #fbf4d9);
+    font-family: 'Inter', sans-serif;
+}
+
+.about-container {
+    max-width: 850px;
+    margin: 120px auto;
+    padding: 50px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #1e3c72;
+    margin-bottom: 20px;
+}
+
+.geo-text {
+    font-size: 18px;
+    color: #333333;
+}
+
+.divider {
+    width: 80px;
+    height: 3px;
+    background-color: #2a5298;
+    margin: 30px auto;
+    border-radius: 2px;
+}
+
+.eng-text {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2a5298;
+}
+
